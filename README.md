@@ -1,2 +1,2 @@
 # polarity
-a gpu circuit and a native emulator for it
+my own gpu isa and design native emulator
