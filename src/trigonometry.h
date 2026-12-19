@@ -1,0 +1,5 @@
+#ifndef POLARITY_TRIGONOMETRY_H
+#define POLARITY_TRIGONOMETRY_H
+
+
+#endif /* end of include guard: POLARITY_TRIGONOMETRY_H */
